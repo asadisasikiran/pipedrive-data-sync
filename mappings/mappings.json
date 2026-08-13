@@ -1,0 +1,14 @@
+[
+  {
+    "pipedriveKey": "name",
+    "inputKey": "fullName"
+  },
+  {
+    "pipedriveKey": "emails",
+    "inputKey": "email"
+  },
+  {
+    "pipedriveKey": "phones",
+    "inputKey": "phone"
+  }
+]
